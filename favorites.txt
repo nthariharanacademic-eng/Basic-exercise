@@ -1,3 +1,6 @@
 Fav food 1
 fav food 2
 fav food 3
+Fav movie 1
+Fav movie 2
+Fav movie 3
